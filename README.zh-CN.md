@@ -1,3 +1,37 @@
+<p align="right">
+  <a href="./README.md">English</a> · <strong>简体中文</strong>
+</p>
+
+<p align="center">
+  <a href="https://skillry.dev/zh/pricing?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-claude-motion-videos_xmas2026&amp;utm_content=hero_banner">
+    <img src="assets/skillry-xmas-zh-hero.png" alt="Skillry 圣诞限时 5 折 — 一行命令装进 920+ Agent Skills 与 35+ AI 媒体模型" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://skillry.dev/zh/pricing?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-claude-motion-videos_xmas2026&amp;utm_content=hero_cta"><img src="assets/cta-claim-zh.png" alt="领取圣诞 5 折 · 终身买断 $124.50" height="46"></a>
+  &nbsp;
+  <a href="https://skillry.dev/zh/skills?free=true&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-claude-motion-videos_xmas2026&amp;utm_content=free_cta"><img src="assets/cta-free-zh.png" alt="先装 87 款免费开源 Skill" height="46"></a>
+  &nbsp;
+  <a href="https://skillry.dev/zh/skills/output/video?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-claude-motion-videos_xmas2026&amp;utm_content=free_cta"><img src="assets/cta-video-zh.png" alt="浏览全部视频 Skill" height="46"></a>
+</p>
+
+> **圣诞限时 5 折 · 结账自动立减（无需优惠码）** — 截止 **北京时间 1 月 4 日 16:00**（美西 1 月 3 日 23:59）· 不用苦抄零散提示词，装进 **920+ 生产级 Skill** 直连 Claude Code、Codex 与 Cursor
+
+| 方案 | 圣诞 5 折价 | 包含权益 | 入口 |
+| --- | --- | --- | --- |
+| **创始终身买断** `最划算` | **`$124.50` 一次性买断** ~~`$249`~~ | 解锁全部 **920+ Pro Skill** + 后续全部新技能 + **3,000 永久 AI 积分**（永不过期） | [**立即领取 5 折 →**](https://skillry.dev/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-motion-videos_xmas2026&utm_content=hero_cta) |
+| **Pro + AI 月付** `首月 5 折` | **`$9.95` 首月** ~~`$19.90/月`~~ | 解锁全库 **920+ Skills** + 每月 **500 AI 积分**直调 35+ 视频/生图模型 | [**$9.95 开通首月 →**](https://skillry.dev/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-motion-videos_xmas2026&utm_content=hero_cta) |
+| **Pro 技能年付** `首年 5 折` | **`$39.50` 首年** ~~`$79/年`~~ | 解锁全库 **920+ Skills** 年度持续更新 | [**5 折拿下年付 →**](https://skillry.dev/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-motion-videos_xmas2026&utm_content=hero_cta) |
+| **开源免费包** `MIT` | **`$0`** | **87 款免费 MIT Skills**（`npx skills add yihui-dev/skillry-skills`） | [**免费试水 →**](https://skillry.dev/zh/skills?free=true&utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-motion-videos_xmas2026&utm_content=free_cta) |
+
+```bash
+# 一行命令先装 87 款免费 MIT 开源 Skill 实测
+npx skills add yihui-dev/skillry-skills
+```
+
+---
+
 # Awesome Claude Motion Videos
 
 [English](README.md) · 简体中文
